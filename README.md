@@ -1,5 +1,6 @@
-# Django-WeatherApp
-Django , External Api - Open-meteo
+# WeatherNow (Weather App)
+
+Django , External Api - Open-mete
 
 #Weather App 
 Multiple Input can be added by pressing Enter button.
