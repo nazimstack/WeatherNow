@@ -1,5 +1,10 @@
-# Django-WeatherApp
-Django , External Api - Open-meteo
+# WeatherNow 🌦️
+
+A web application designed to track weather patterns in real-time.
+
+## Tech Stack
+![Django](https://shields.io)
+![Open-Meteo](https://shields.io)
 
 #Weather App 
 Multiple Input can be added by pressing Enter button.
