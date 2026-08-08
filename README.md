@@ -6,7 +6,7 @@ A web application designed to track weather patterns in real-time.
 ![Django](https://shields.io)
 ![Open-Meteo](https://shields.io)
 
-#Weather App 
+## Functionality
 Multiple Input can be added by pressing Enter button.
 
 Result will display with following parameters:
